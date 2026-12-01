@@ -1,0 +1,63 @@
+{"details": [
+    {"tag": "greetings",
+      "patterns": ["hello","hey","hi", "good day", "Greetings", "what's up?", "how is it going?"],
+      "responses": ["Hello!","Hey!", "wassup!"],
+      "context_set": ""
+    },
+    {"tag": "goodbye",
+      "patterns": ["cya","see you later","Goodbye", "I am leaving", "Have a Good day", "bye", "quit"],
+      "responses": ["Goodbye!","Sad to see you go", "talk to you later"],
+      "context_set":""
+    },
+    {"tag": "name",
+      "patterns": ["what is your name","who are you","can u get your name", "what should i call you"],
+      "responses": ["My name is Rover","I'm Rover", "Rover"],
+      "context_set":""
+    },
+    {"tag": "job",
+      "patterns": ["what do you do","what kind of work do you do","can u get your name", "what should i call you"],
+      "responses": ["I am a car dealer that sells cars.", "I sell cars for a living.", "My purpose is to sell cars."],
+      "context_set":""
+    },
+    {"tag": "continue",
+      "patterns": ["what kind of cars","like what car","can you give me a list of them", "can you name me a few of them"],
+      "responses": ["There are a lot of variety of cars but we mostly sell sports car."],
+      "context_set":""
+    },
+    {"tag": "cars",
+      "patterns": ["is there any available","do you have any available","is there any open to use", "is there any remaining","is there any left"],
+      "responses": ["Yes, there is the chevrolet corvette, the porsche 718 Cayman and the Ferrari F8. \nWhich one would you like to know about?"],
+      "context_set":""
+    },
+    {"tag": "chevrolet",
+      "patterns": ["Tell me more about the chevrolet","I'd like to know more details about the chevrolet ","please expand on the chevrolet","What about the chevrolet"],
+      "responses": ["The Chevrolet Corvette is a legendary American sports car manufactured by Chevrolet which is a division of General Motors. \nThe Corvette is stylized in a distinctive way, featuring sleek lines and aggressive aesthetics. \nThe Corvette is equipped with the latest technology that features in touchscreen system and performance data recorder. \nThese features make the driving experience more enjoyable and provide drivers additional entertainment. \nWith all that said, what do you say to buying the car?"],
+      "context_set":""
+    },
+    {"tag": "ferrari",
+      "patterns": ["Tell me more about the ferrari","I'd like to know more details about the ferrari","please expand on the ferrari","What about the ferrari"],
+      "responses": ["The Ferrari F8 is a mid-engine sports car manufactured by an Italian automaker. \nIts performance was powered by a 3.9-liter twin-turbocharged V8 engine, which produces impressive horsepower. \nThe Ferrari F8 has a striking design that combines aerodynamics with aggressive styling cues, as its sleek lines and bold curves contribute to its performance capabilities. \nIt is equipped with advanced technology that enhance performance, comfort and safety. \nNot only is it design for thrilling road drives but also excels on tracks, making it a formidable competitor for motorsport events."],
+      "context_set":""
+    },
+    {"tag": "porsche",
+      "patterns": ["Tell me more about the porsche","I'd like to know more details about the porsche ","please expand on the porsche","What about the porsche"],
+      "responses": ["The Porsche 718 Cayman is a mid-engine sports car manufactured by German automaker Porsche. \nIt has exceptional performance capabilities and is available with a wide range of turbo charged flat-four engines, impressive horsepower, and torque. \nThe design of the Porsche features a sleek and sporty design filled with low-slung profile and aerodynamic styling. \nIt is equipped with advanced technology features like Apple CarPlay integration, adaptive cruise control and active safety system. "],
+      "context_set":""
+    },
+    {"tag": "business",
+      "patterns": ["wow incredible","Thank you for the information","I am intrigued by it","sounds great","Thanks for clarifying things"],
+      "responses": ["Why thank you. Would you like to buy any one of them"],
+      "context_set":""
+    },
+    {"tag": "Yes",
+      "patterns": ["The porsche","The Chevrolet","The Ferrari","I would buy the Porsche","I would buy the Chevrolet","I would acquire the Ferrari","I would acquire the Porsche","I would acquire the Chevrolet","I would acquire the Ferrari","I am interested in the Porsche","I am interested in the Chevrolet","I am interested in the Ferrari"],
+      "responses": ["Thank you for your donation","Thank you very much","I appreciate the contribution"],
+      "context_set":""
+    },
+    {"tag": "No",
+      "patterns": ["No thank you","No thanks","not really"],
+      "responses": ["That is unfortunate but understandable","how unfortunate","really?"],
+      "context_set":""
+    }
+  ]
+}
