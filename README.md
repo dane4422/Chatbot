@@ -118,3 +118,12 @@ The Tkinter window (600×800, titled **"Master car lover"**) contains:
 - A scrolling chat area that shows `You:` and `Bot:` messages
 - An input field and an **Ask** button (pressing **Enter** also sends)
 - Spoken replies from `pyttsx4`
+
+## 🛠️ Built With
+
+- [Python](https://www.python.org/)
+- [TensorFlow / Keras](https://www.tensorflow.org/): neural network
+- [NLTK](https://www.nltk.org/): tokenization and lemmatization
+- [NumPy](https://numpy.org/): array handling
+- [Tkinter](https://docs.python.org/3/library/tkinter.html): GUI
+- [pyttsx4](https://pypi.org/project/pyttsx4/): text-to-speech
